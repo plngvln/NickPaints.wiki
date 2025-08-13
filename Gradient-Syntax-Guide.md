@@ -45,20 +45,25 @@ Here are some pre-made designs to get you started. Copy and paste them into the 
 
 ### Ocean Breeze
 A calm, slow gradient that evokes the sea and sky.
+
 #00c6ff, #0072ff, #00c6ff, speed(10000)
 
 ### Sunset Glow
 A warm, static gradient representing a sunset. The `static` argument prevents it from moving.
+
 #ff7e5f, #feb47b static(true)
 
 ### Cyberpunk Neon
 A fast, sharp-edged animation using the `block` style for a futuristic, glitchy look.
+
 #f00fb4, #00f0f0, #f00fb4, style(block) speed(1000) segment(6)
 
 ### Forest Floor
 A long, subtle gradient that slowly scrolls across your name, revealing new shades of green and brown over time.
+
 #2C5364, #203A43, #0F2027, #2C5364, speed(20000) segment(20)
 
 ### Fireball
 A fiery gradient moving from right to left, as if being cast.
+
 #ff4b2b, #ff416c, #ff4b2b, direction(rtl) speed(2500)
