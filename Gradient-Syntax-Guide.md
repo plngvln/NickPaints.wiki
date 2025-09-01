@@ -15,7 +15,7 @@ Colors are defined using standard 6-digit HEX codes, separated by commas. You ca
 
 **Example:** A simple gradient from a hot pink to a cyan.
 
-#ff00ff, #00ffff
+#ff00ff, #00ffff, #ff00ff
 
 ---
 
