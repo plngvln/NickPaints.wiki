@@ -11,7 +11,7 @@ NickPaints is a Fabric mod and requires the following dependencies to be install
 
 ## 2. Installation
 
-1.  Download the latest version of NickPaints from its official [Modrinth Page](https://modrinth.com/mod/nickpaints) or the project's [GitHub Releases](https://github.com/plngvln/GradientNickname/releases).
+1.  Download the latest version of NickPaints from its official [Modrinth Page](https://modrinth.com/mod/nickpaints).
 2.  Place the downloaded `.jar` file into your `.minecraft/mods` folder.
 3.  Ensure both Fabric Loader and Fabric API are also in your `mods` folder.
 4.  Launch the game using your Fabric installation.
